@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nairobi Industry Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* Custom hover effects to complement Bootstrap classes */
+    .img-container {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .img-container img {
+      transition: transform 0.4s ease-in-out;
+      object-fit: cover;
+      height: 280px; /* Uniform height for a clean grid */
+      width: 100%;
+    }
+    .img-container:hover img {
+      transform: scale(1.08);
+    }
+    .img-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      color: #fff;
+    }
+    .img-container:hover .img-overlay {
+      opacity: 1;
+    }
+    .badge-industry {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      z-index: 5;
+    }
+  </style>
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">
+      <i class="bi bi-geo-alt-fill text-danger"></i> Nairobi Recreation
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="Experience.html">Experiences</a></li>
+        <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5 text-center container">
+  <div class="row py-lg-5">
+    <div class="col-lg-8 col-md-10 mx-auto">
+      <h1 class="fw-bold">Nairobi <span class="text-danger">Industry Hub</span></h1>
+      <p class="lead text-muted">Nairobi is more than an industrial and commercial center—it is a living recreational ecosystem where nature, innovation, and people thrive together. From green parks and wildlife reserves to sports facilities and outdoor social spaces, the city’s recreational sites play a vital role in climate change mitigation by cooling urban areas, conserving biodiversity, and promoting sustainable land use. These spaces support the economy through tourism, green jobs, creative industries, and community enterprises, while improving public health, social cohesion, and environmental awareness. Over time, investing in recreation strengthens Nairobi’s resilience, ensuring long-term economic growth, a healthier population, and a sustainable urban future for generations.</p>
+    </div>
+  </div>
+</section>
+
+<div class="container mb-5">
+  <div class="row g-4">
+
+    <div class="col-lg-4 col-md-6">
+      <div class="img-container shadow-sm" data-bs-toggle="modal" data-bs-target="#galleryModal" data-bs-img="https://images.unsplash.com/photo-1580193183577-4566c5d5e505?auto=format&fit=crop&w=800&q=80" data-bs-title="Finance & Banking">
+        <span class="badge badge-industry bg-danger">Finance</span>
+        <img src="https://images.unsplash.com/photo-1580193183577-4566c5d5e505?auto=format&fit=crop&w=800&q=80" alt="Nairobi CBD">
+        <div class="img-overlay text-center p-3">
+          <i class="bi bi-graph-up-arrow fs-1 mb-2"></i>
+          <h5 class="fw-bold">The CBD Hub</h5>
+          <p class="small">Regional financial headquarters for East Africa.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="img-container shadow-sm" data-bs-toggle="modal" data-bs-target="#galleryModal" data-bs-img="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" data-bs-title="Technology (Silicon Savannah)">
+        <span class="badge badge-industry bg-danger">Tech</span>
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Tech Hub">
+        <div class="img-overlay text-center p-3">
+          <i class="bi bi-cpu fs-1 mb-2"></i>
+          <h5 class="fw-bold">Silicon Savannah</h5>
+          <p class="small">The heart of innovation and digital transformation.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="img-container shadow-sm" data-bs-toggle="modal" data-bs-target="#galleryModal" data-bs-img="https://images.unsplash.com/photo-1590001158193-7903d2e5eec1?auto=format&fit=crop&w=800&q=80" data-bs-title="Agriculture & Export">
+        <span class="badge badge-industry bg-danger">Agri-Business</span>
+        <img src="https://images.unsplash.com/photo-1590001158193-7903d2e5eec1?auto=format&fit=crop&w=800&q=80" alt="Tea Plantation">
+        <div class="img-overlay text-center p-3">
+          <i class="bi bi-leaf fs-1 mb-2"></i>
+          <h5 class="fw-bold">Tea & Coffee</h5>
+          <p class="small">Kenya's world-class agricultural exports.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="img-container shadow-sm" data-bs-toggle="modal" data-bs-target="#galleryModal" data-bs-img="https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=800&q=80" data-bs-title="Wildlife Tourism">
+        <span class="badge badge-industry bg-danger">Tourism</span>
+        <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=800&q=80" alt="Giraffes">
+        <div class="img-overlay text-center p-3">
+          <i class="bi bi-camera fs-1 mb-2"></i>
+          <h5 class="fw-bold">Wildlife Reserves</h5>
+          <p class="small">The only capital with a National Park.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="img-container shadow-sm" data-bs-toggle="modal" data-bs-target="#galleryModal" data-bs-img="https://images.unsplash.com/photo-1571171637578-41bc2dd4dcd2?auto=format&fit=crop&w=800&q=80" data-bs-title="Infrastructure & Transport">
+        <span class="badge badge-industry bg-danger">Transport</span>
+        <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=800&q=80" alt="Expressway">
+        <div class="img-overlay text-center p-3">
+          <i class="bi bi-truck fs-1 mb-2"></i>
+          <h5 class="fw-bold">Logistics Hub</h5>
+          <p class="small">Modern Expressways and the SGR railway.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="img-container shadow-sm" data-bs-toggle="modal" data-bs-target="#galleryModal" data-bs-img="https://images.unsplash.com/photo-1549194388-f61be84a6e9e?auto=format&fit=crop&w=800&q=80" data-bs-title="Real Estate & Construction">
+        <span class="badge badge-industry bg-danger">Real Estate</span>
+        <img src="https://images.unsplash.com/photo-1549194388-f61be84a6e9e?auto=format&fit=crop&w=800&q=80" alt="Building">
+        <div class="img-overlay text-center p-3">
+          <i class="bi bi-building-up fs-1 mb-2"></i>
+          <h5 class="fw-bold">Urban Expansion</h5>
+          <p class="small">The booming Nairobi skyline and property market.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content border-0">
+      <div class="modal-header bg-dark text-white">
+        <h5 class="modal-title" id="modalTitle">Image Preview</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-0">
+        <img src="" id="modalImg" class="img-fluid w-100" alt="Nairobi Industry">
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-0 text-secondary">&copy; 2026 Nairobi Recreation Hub. Highlighting the heart of Kenya.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const galleryModal = document.getElementById('galleryModal');
+  galleryModal.addEventListener('show.bs.modal', function (event) {
+    const button = event.relatedTarget;
+    const imgSrc = button.getAttribute('data-bs-img');
+    const title = button.getAttribute('data-bs-title');
+
+    const modalImage = galleryModal.querySelector('#modalImg');
+    const modalTitle = galleryModal.querySelector('#modalTitle');
+
+    modalImage.src = imgSrc;
+    modalTitle.textContent = title;
+  });
+</script>
+
+</body>
+</html>
